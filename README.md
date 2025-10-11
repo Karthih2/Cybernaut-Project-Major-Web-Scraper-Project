@@ -1,9 +1,7 @@
-```markdown
 # 🌐 Tech Job Portal
 A **Python-based job scraping and analysis tool** for **Naukri** and **LinkedIn**, providing a **centralized dashboard** to search, filter, save, and analyze tech job postings.  
 Developed by **Karthick S** as part of the **Cybernaut Internship**.
 
----
 
 ## 🚀 Project Overview
 Tech Job Portal automates job listing collection and provides:
@@ -14,7 +12,6 @@ Tech Job Portal automates job listing collection and provides:
 - **Analytics:** Shows total jobs per platform  
 - **User Interaction:** Save favorite jobs for future reference  
 
----
 
 ## ⚙️ Features
 - Multi-source job scraping  
@@ -24,7 +21,6 @@ Tech Job Portal automates job listing collection and provides:
 - Real-time analytics on job counts per platform  
 - Secure login and user management  
 
----
 
 ## 🛠️ Tech Stack
 | Layer | Technology |
@@ -36,7 +32,6 @@ Tech Job Portal automates job listing collection and provides:
 | Concurrency | concurrent.futures ⚡ |
 | Authentication | Flask-Login, Werkzeug 🔐 |
 
----
 
 ## 🗂 Project Structure
 
@@ -47,7 +42,7 @@ tech-job-portal/
 ├── templates/        # HTML templates
 ├── requirements.txt  # Python dependencies
 └── README.md         # Project documentation
----
+
 
 ## 📌 Methods
 1. **Data Extraction:** Scrape job title, company, location, and description  
@@ -56,7 +51,6 @@ tech-job-portal/
 4. **Flask Integration:** Connect backend scraping with frontend dashboard  
 5. **User Interface:** Input job titles, view real-time results, interact with saved jobs  
 
----
 
 ## ⚡ Future Enhancements
 - AI-based job recommendations 🤖  
@@ -65,7 +59,6 @@ tech-job-portal/
 - Expand to platforms like Indeed, Glassdoor, Monster 🌍  
 - Admin analytics dashboard 📊  
 
----
 
 ## 🔗 References
 1. [Naukri India](https://www.naukri.com)  
@@ -75,4 +68,4 @@ tech-job-portal/
 5. [pandas](https://pandas.pydata.org/docs/)  
 6. [Flask](https://flask.palletsprojects.com/)  
 7. [MySQL](https://dev.mysql.com/doc)
-```
+
