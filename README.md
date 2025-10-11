@@ -35,13 +35,7 @@ Tech Job Portal automates job listing collection and provides:
 
 ## 🗂 Project Structure
 
-tech-job-portal/
-    ├── app.py            # Flask backend
-    ├── scraper.py        # Web scraping scripts
-    ├── models.py         # Database models
-    ├── templates/        # HTML templates
-    ├── requirements.txt  # Python dependencies
-    └── README.md         # Project documentation
+<img width="779" height="342" alt="image" src="https://github.com/user-attachments/assets/123e80f2-d7f3-4d70-8133-6e738f523478" />
 
 ## 📌 Methods
 1. **Data Extraction:** Scrape job title, company, location, and description  
