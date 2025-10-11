@@ -39,7 +39,6 @@ Tech Job Portal automates job listing collection and provides:
 ---
 
 ## 🗂 Project Structure
-```
 
 tech-job-portal/
 ├── app.py            # Flask backend
@@ -48,9 +47,6 @@ tech-job-portal/
 ├── templates/        # HTML templates
 ├── requirements.txt  # Python dependencies
 └── README.md         # Project documentation
-
-```
-
 ---
 
 ## 📌 Methods
@@ -80,5 +76,3 @@ tech-job-portal/
 6. [Flask](https://flask.palletsprojects.com/)  
 7. [MySQL](https://dev.mysql.com/doc)
 ```
-
-Do you want me to create that version too?
